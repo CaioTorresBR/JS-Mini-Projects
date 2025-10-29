@@ -1,0 +1,12 @@
+{
+  "objects": ["chair", "laptop", "bottle", "mirror", "pen", "backpack", "clock", "key", "lamp", "phone"],
+  "foods": ["pizza", "bread", "rice", "chocolate", "pasta", "cheese", "salad", "apple", "burger", "egg"],
+  "countries": ["Brazil", "Canada", "Japan", "Germany", "France", "Australia", "Italy", "Mexico", "India", "Egypt"],
+  "sports": ["soccer", "basketball", "tennis", "swimming", "baseball", "volleyball", "golf", "boxing", "cycling", "running"],
+  "clothing": ["shirt", "jeans", "dress", "jacket", "hat", "scarf", "socks", "shoes", "skirt", "coat"],
+  "professions": ["teacher", "doctor", "engineer", "chef", "artist", "nurse", "pilot", "lawyer", "programmer", "farmer"],
+  "songs": ["Imagine", "Thriller", "Shape of You", "Bohemian Rhapsody", "Hey Jude", "Smells Like Teen Spirit", "Rolling in the Deep", "Hotel California", "Billie Jean", "Blinding Lights"],
+  "brands": ["Apple", "Nike", "Coca-Cola", "Samsung", "Adidas", "Google", "Toyota", "Microsoft", "Amazon", "Sony"],
+  "animals": ["dog", "cat", "elephant", "lion", "tiger", "bird", "horse", "fish", "rabbit", "bear"],
+  "personalities": ["Elon Musk", "Taylor Swift", "Barack Obama", "Cristiano Ronaldo", "Jesus", "Beyoncé", "Leonardo DiCaprio", "Bill Gates", "Rihanna", "Michael Jordan"]
+}
