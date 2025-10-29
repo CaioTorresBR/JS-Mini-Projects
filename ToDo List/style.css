@@ -1,0 +1,96 @@
+/* === General Layout === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Headings === */
+h1 {
+  color: white;
+  margin-top: 50px;
+  font-size: 2.5em;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 20px;
+}
+
+/* === To-Do Container === */
+#items {
+  width: 90%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* === Individual Item Rows === */
+#items div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#items div:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* === Buttons === */
+button {
+  background-color: #ff6f3c;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #ff5722;
+}
+
+/* === Input === */
+input[type="text"] {
+  width: 250px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 1em;
+}
+
+input[type="text"]:focus {
+  box-shadow: 0 0 0 3px rgba(255, 111, 60, 0.4);
+}
+
+/* === Layout for Add Section === */
+input,
+button {
+  margin-top: 15px;
+}
+
+@media (max-width: 500px) {
+  input[type="text"] {
+    width: 70%;
+  }
+}
